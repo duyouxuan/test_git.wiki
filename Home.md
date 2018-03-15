@@ -7,3 +7,5 @@
 
 平台：
   windows
+
+c# excel sheet显示控件。
